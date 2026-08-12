@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi, I'm Mahadeva 👋
 
-<!--
-**Mahadevaswamy123/Mahadevaswamy123** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+MCA Graduate | Full Stack & DevOps Engineer | Bengaluru
 
-Here are some ideas to get you started:
+## 🛠️ Tech Stack
+**Cloud & DevOps:** AWS · Kubernetes · Terraform · Docker · GitHub Actions · ArgoCD
+**Frontend:** React.js · Next.js · Tailwind CSS
+**Backend:** Node.js · Express.js · Go · REST APIs
+**Databases:** PostgreSQL · MySQL · MongoDB · Redis
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Projects
+- **DevSecOps Blog Platform** — AWS EKS · Terraform · 10-stage GitHub Actions · Trivy · Checkov
+- **Go Web App CI/CD** — Docker multi-stage · Kubernetes · Helm · ArgoCD · Kind
+- **JSS Journal System** — Live at jssjournal.org · Next.js · AWS · PostgreSQL
+
+
+## 📫 Reach me
+LinkedIn: www.linkedin.com/in/mahadevaswamy-hs-89bb9720a 
+Email: mswamyhs2002@email.com
